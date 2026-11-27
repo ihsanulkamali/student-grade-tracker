@@ -49,4 +49,4 @@ student-grade-tracker/
 ## Author
 Ihsanulkamali
 
-This project is part of my journey in learning programming and building a computer science portfolio.
+This project is part of my journey in learning programming and building a computer engineering portfolio.
